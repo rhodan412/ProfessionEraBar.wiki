@@ -27,7 +27,7 @@ These are eras **within a Retail profession**, not separate WoW clients.
 
 - A **colored** button represents a learned expansion tier. Click it to select that tier of the current profession; the selected era is highlighted.
 - Hover a learned button to see its expansion name and skill level. When the tier has specialization points available, the tooltip also shows their count.
-- A **grayscale** button represents an unlearned tier. Hover it to see the expansion name and "Unlearned for this profession." Clicking it does not select a profession the character has not learned.
+- A **grayscale** button represents an unlearned tier. Hover it to see the expansion name and the status message `Unlearned for this profession`. Clicking it does not select a profession the character has not learned.
 
 The number of colored buttons depends on what that character has learned. All twelve positions remain visible.
 

@@ -20,6 +20,6 @@ Use **Ctrl + left click** to toggle locking. While unlocked, drag to move it or 
 
 ## Report a problem
 
-If the behavior still differs from the guide, [open a bug report](https://github.com/rhodan412/ProfessionEraBar/issues/new/choose). Include the addon version, Retail client version, profession and expansion tier, active tab, exact steps, expected and actual result, and any Lua error. A real in-game screenshot or short recording can help. Mention whether the problem also occurs with other addons disabled.
+If the behavior still differs from the guide, [open a bug report](https://github.com/rhodan412/ProfessionEraBar/issues/new/choose). Include the profession and expansion tier, active tab, exact steps, expected and actual result, and any Lua error. Add the addon package and Retail client version when known. A real in-game screenshot or short recording can help. Mention whether the problem also occurs with other addons disabled.
 
 [Getting Started](Getting-Started) · [Using the Era Bar](Using-the-Era-Bar) · [Launcher and Settings](Launcher-and-Settings) · [Wiki Home](Home)
